@@ -66,7 +66,7 @@ namespace Ecom.infrastructure.Repositries
         public async Task SendEmail(string email, string code, string component, string subject, string message)
         {
             var result = new EmailDTO(email,
-                "a.j47sharp@gmail.com",
+                "samerrazzaqt@gmail.com",
                 subject
                 , EmailStringBody.send(email, code, component, message));
             await emailService.SendEmail(result);
